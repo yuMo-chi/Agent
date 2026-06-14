@@ -1,0 +1,10 @@
+==================================================
+[AI] Smart Note App - Flask REST API + RAG (DashScope Embedding)
+==================================================
+[OK] Model: deepseek-v3
+[OK] Embedding: text-embedding-v3 (DashScope Cloud)
+[DB] Database: C:\Users\³¿»á\Desktop\smart-note-app\backend\notes.db
+[URL] API: http://127.0.0.1:5000/api
+==================================================
+ * Serving Flask app 'app'
+ * Debug mode: off
